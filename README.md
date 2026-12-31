@@ -24,7 +24,7 @@
 ---
 
 <div align="left">
-  <h4>Hi, my name is Alex and I'm a Computer Science student<br>at the University of Texas at Austin</h4>
+  <h4>Hi, my name is Alex and I'm a university student<br>studying computer science</h4>
 </div>
 
 <div align="right">
